@@ -1,0 +1,52 @@
+state,us_region,total_questions,required_correct,passing_percent,min_permit_age_years,practice_test_url
+Alabama,South,30,24,80,15,https://drivinglicensetestonline.com/state/alabama-alea/
+Alaska,West,20,16,80,14,https://drivinglicensetestonline.com/country/united-states/
+Arizona,West,30,24,80,15.5,https://drivinglicensetestonline.com/state/arizona-mvd/
+Arkansas,South,25,20,80,14,https://drivinglicensetestonline.com/country/united-states/
+California,West,46,38,80,15.5,https://drivinglicensetestonline.com/state/california-dmv/
+Colorado,West,25,20,80,15,https://drivinglicensetestonline.com/state/colorado-dmv/
+Connecticut,Northeast,25,20,80,16,https://drivinglicensetestonline.com/state/connecticut-dmv/
+Delaware,South,30,24,80,16,https://drivinglicensetestonline.com/country/united-states/
+"District of Columbia",South,25,20,80,16,https://drivinglicensetestonline.com/country/united-states/
+Florida,South,50,40,80,15,https://drivinglicensetestonline.com/state/florida-dhsmv/
+Georgia,South,40,30,75,15,https://drivinglicensetestonline.com/state/georgia-dds/
+Hawaii,West,30,24,80,15.5,https://drivinglicensetestonline.com/country/united-states/
+Idaho,West,40,34,85,14.5,https://drivinglicensetestonline.com/country/united-states/
+Illinois,Midwest,35,28,80,15,https://drivinglicensetestonline.com/state/illinois-dmv/
+Indiana,Midwest,50,42,84,15,https://drivinglicensetestonline.com/state/indiana-bmv/
+Iowa,Midwest,35,28,80,14,https://drivinglicensetestonline.com/country/united-states/
+Kansas,Midwest,25,20,80,14,https://drivinglicensetestonline.com/country/united-states/
+Kentucky,South,40,32,80,16,https://drivinglicensetestonline.com/state/kentucky-kytc/
+Louisiana,South,40,32,80,15,https://drivinglicensetestonline.com/state/louisiana-omv/
+Maine,Northeast,30,24,80,15,https://drivinglicensetestonline.com/country/united-states/
+Maryland,South,25,22,88,15.75,https://drivinglicensetestonline.com/state/maryland-mva/
+Massachusetts,Northeast,25,18,72,16,https://drivinglicensetestonline.com/state/massachusetts-rmv/
+Michigan,Midwest,50,40,80,14.75,https://drivinglicensetestonline.com/state/michigan-sos/
+Minnesota,Midwest,40,32,80,15,https://drivinglicensetestonline.com/state/minnesota-dvs/
+Mississippi,South,30,24,80,15,https://drivinglicensetestonline.com/country/united-states/
+Missouri,Midwest,25,20,80,15,https://drivinglicensetestonline.com/state/missouri-dor/
+Montana,West,33,27,82,14.5,https://drivinglicensetestonline.com/country/united-states/
+Nebraska,Midwest,25,20,80,15,https://drivinglicensetestonline.com/country/united-states/
+Nevada,West,25,20,80,15.5,https://drivinglicensetestonline.com/state/nevada-dmv/
+"New Hampshire",Northeast,40,32,80,15.5,https://drivinglicensetestonline.com/country/united-states/
+"New Jersey",Northeast,50,40,80,16,https://drivinglicensetestonline.com/state/new-jersey-mvc/
+"New Mexico",West,25,18,72,15,https://drivinglicensetestonline.com/country/united-states/
+"New York",Northeast,20,14,70,16,https://drivinglicensetestonline.com/state/new-york-dmv/
+"North Carolina",South,25,20,80,15,https://drivinglicensetestonline.com/state/north-carolina-dmv/
+"North Dakota",Midwest,25,20,80,14,https://drivinglicensetestonline.com/country/united-states/
+Ohio,Midwest,40,30,75,15.5,https://drivinglicensetestonline.com/state/ohio-bmv/
+Oklahoma,South,50,40,80,15.5,https://drivinglicensetestonline.com/state/oklahoma-dps/
+Oregon,West,35,28,80,15,https://drivinglicensetestonline.com/state/oregon-dmv/
+Pennsylvania,Northeast,18,15,83,16,https://drivinglicensetestonline.com/state/pennsylvania-penndot/
+"Rhode Island",Northeast,40,28,70,16,https://drivinglicensetestonline.com/country/united-states/
+"South Carolina",South,30,24,80,15,https://drivinglicensetestonline.com/state/south-carolina-dmv/
+"South Dakota",Midwest,25,20,80,14,https://drivinglicensetestonline.com/country/united-states/
+Tennessee,South,30,24,80,15,https://drivinglicensetestonline.com/state/tennessee-dos/
+Texas,South,30,21,70,15,https://drivinglicensetestonline.com/state/texas-dps/
+Utah,West,25,20,80,15,https://drivinglicensetestonline.com/state/utah-dld/
+Vermont,Northeast,20,16,80,15,https://drivinglicensetestonline.com/country/united-states/
+Virginia,South,35,30,86,15.5,https://drivinglicensetestonline.com/state/virginia-dmv/
+Washington,West,40,32,80,15,https://drivinglicensetestonline.com/state/washington-dol/
+"West Virginia",South,25,19,76,15,https://drivinglicensetestonline.com/country/united-states/
+Wisconsin,Midwest,50,40,80,15,https://drivinglicensetestonline.com/state/wisconsin-dmv/
+Wyoming,West,25,20,80,15,https://drivinglicensetestonline.com/country/united-states/
